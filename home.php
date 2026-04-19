@@ -4,15 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>home page</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <h1>Welcome to the home page</h1>
     <p>This is a simple home page.</p>
-    <button onclick="showAlert()">Click me!</button>
-    <script>
-        function showAlert() {
-            alert('Hello from JavaScript!');
-        }
-    </script>
+    <input type="text" name="username" id="uname" placeholder="Enter your username">
+    <input type="password" name="pass" id="pass" placeholder="Enter your password">
+    <button type="submit">Login</button>
 </body>
 </html>
